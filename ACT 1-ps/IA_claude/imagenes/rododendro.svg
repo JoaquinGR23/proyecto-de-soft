@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="titleRododendro">
+  <title id="titleRododendro">Ilustración de un arbusto de rododendro con flores rosadas</title>
+  <rect width="400" height="300" fill="#F2F4EC"/>
+  <ellipse cx="200" cy="272" rx="130" ry="10" fill="#24382A" opacity="0.08"/>
+  <ellipse cx="200" cy="180" rx="120" ry="80" fill="#4F6F52"/>
+  <ellipse cx="150" cy="160" rx="70" ry="50" fill="#6B8F71"/>
+  <ellipse cx="255" cy="165" rx="65" ry="48" fill="#6B8F71"/>
+  <g fill="#B5487B">
+    <g transform="translate(120,110)">
+      <circle r="9"/><circle r="9" transform="rotate(72)"/><circle r="9" transform="rotate(144)"/>
+      <circle r="9" transform="rotate(216)"/><circle r="9" transform="rotate(288)"/>
+      <circle r="6" fill="#D6A226"/>
+    </g>
+    <g transform="translate(170,90)">
+      <circle r="10"/><circle r="10" transform="rotate(72)"/><circle r="10" transform="rotate(144)"/>
+      <circle r="10" transform="rotate(216)"/><circle r="10" transform="rotate(288)"/>
+      <circle r="6" fill="#D6A226"/>
+    </g>
+    <g transform="translate(225,105)">
+      <circle r="9"/><circle r="9" transform="rotate(72)"/><circle r="9" transform="rotate(144)"/>
+      <circle r="9" transform="rotate(216)"/><circle r="9" transform="rotate(288)"/>
+      <circle r="6" fill="#D6A226"/>
+    </g>
+    <g transform="translate(270,130)">
+      <circle r="9"/><circle r="9" transform="rotate(72)"/><circle r="9" transform="rotate(144)"/>
+      <circle r="9" transform="rotate(216)"/><circle r="9" transform="rotate(288)"/>
+      <circle r="6" fill="#D6A226"/>
+    </g>
+    <g transform="translate(200,150)">
+      <circle r="9"/><circle r="9" transform="rotate(72)"/><circle r="9" transform="rotate(144)"/>
+      <circle r="9" transform="rotate(216)"/><circle r="9" transform="rotate(288)"/>
+      <circle r="6" fill="#D6A226"/>
+    </g>
+  </g>
+  <rect x="185" y="240" width="30" height="30" fill="#6B4F3B"/>
+</svg>

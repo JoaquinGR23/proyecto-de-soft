@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo estático y accesible de las plantas de mi jardín de interior y exterior.">
+    <title>El Jardín de Casa - Catálogo de Plantas</title>
+    <link rel="stylesheet" href="estilosIA.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1>El Jardín de Casa</h1>
+            <nav aria-label="Navegación principal">
+                <ul>
+                    <li><a href="#catalogo">Catálogo de Plantas</a></li>
+                    <li><a href="#mantenimiento">Quién Mantiene el Sitio</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECCIÓN CATÁLOGO CON FILTRADO PURE CSS -->
+        <section id="catalogo" class="section-padding">
+            <h2>Nuestro Catálogo de Plantas</h2>
+            <p>Seleccioná una categoría para filtrar las plantas de forma instantánea:</p>
+
+            <!-- El Radio Hack requiere que los inputs estén antes del contenedor de las tarjetas -->
+            <div class="filtro-control">
+
+                <input type="radio" id="cat-interior" name="filtro-plantas" checked>
+                <label class="btn-filtro" for="cat-interior">Plantas de Interior</label>
+
+                <input type="radio" id="cat-exterior" name="filtro-plantas">
+                <label class="btn-filtro" for="cat-exterior">Plantas de Exterior</label>
+
+                <!-- CONTENEDOR DE TARJETAS (Hermano general de los inputs superiores) -->
+                <div class="grid-plantas">
+                    
+                    <!-- PLANTAS DE INTERIOR -->
+                    <article class="tarjeta-planta interior">
+                        <h3>Sansevieria</h3>
+                        <div class="imagen-wrapper">
+                            <img src="imagenes/sansevieria.jpg" alt="Planta Sansevieria en maceta moderna de interior con hojas alargadas y bordes amarillos.">
+                        </div>
+                        <div class="tarjeta-info">
+                            <a class="btn-pdf" href="info/sansevieria.pdf" download>Descargar Info (PDF)</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-planta interior">
+                        <h3>Helecho Serrucho</h3>
+                        <div class="imagen-wrapper">
+                            <img src="imagenes/helecho.jpg" alt="Helecho Serrucho colgante de interior con frondas verdes densas y arqueadas.">
+                        </div>
+                        <div class="tarjeta-info">
+                            <a class="btn-pdf" href="info/helecho.pdf" download>Descargar Info (PDF)</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-planta interior">
+                        <h3>Potus</h3>
+                        <div class="imagen-wrapper">
+                            <img src="imagenes/potus.jpg" alt="Planta Potus de interior con hojas en forma de corazón variegadas en tonos verdes y crema.">
+                        </div>
+                        <div class="tarjeta-info">
+                            <a class="btn-pdf" href="info/potus.pdf" download>Descargar Info (PDF)</a>
+                        </div>
+                    </article>
+
+                    <!-- PLANTAS DE EXTERIOR -->
+                    <article class="tarjeta-planta exterior">
+                        <h3>Rosal</h3>
+                        <div class="imagen-wrapper">
+                            <img src="imagenes/rosal.jpg" alt="Arbusto de rosal de exterior florecido con rosas de color rojo intenso bajo la luz del sol.">
+                        </div>
+                        <div class="tarjeta-info">
+                            <a class="btn-pdf" href="info/rosal.pdf" download>Descargar Info (PDF)</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-planta exterior">
+                        <h3>Lavanda</h3>
+                        <div class="imagen-wrapper">
+                            <img src="imagenes/lavanda.jpg" alt="Mata de lavanda de exterior en el suelo del jardín con espigas florales violetas y abejas.">
+                        </div>
+                        <div class="tarjeta-info">
+                            <a class="btn-pdf" href="info/lavanda.pdf" download>Descargar Info (PDF)</a>
+                        </div>
+                    </article>
+
+                    <article class="tarjeta-planta exterior">
+                        <h3>Hortensia</h3>
+                        <div class="imagen-wrapper">
+                            <img src="imagenes/hortensia.jpg" alt="Arbusto de hortensia de exterior con grandes pompones de flores en tonos azules y rosados.">
+                        </div>
+                        <div class="tarjeta-info">
+                            <a class="btn-pdf" href="info/hortensia.pdf" download>Descargar Info (PDF)</a>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN MANTENIMIENTO -->
+        <section id="mantenimiento" class="section-padding bg-alternativo">
+            <div class="container-reducido">
+                <h2>Quién Mantiene el Sitio</h2>
+                <p>Este catálogo digital es mantenido con dedicación por un equipo apasionado por la botánica y el paisajismo sustentable, buscando promover el cultivo responsable de especies tanto dentro del hogar como en espacios abiertos urbanos.</p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN CONTACTO -->
+        <section id="contacto" class="section-padding">
+            <div class="container-reducido">
+                <h2>Contacto</h2>
+                <p>¿Tenés alguna consulta sobre el cuidado de estas plantas? Dejanos tu mensaje:</p>
+                <form action="#" method="POST" class="formulario-contacto">
+                    <div class="form-group">
+                        <label for="nombre">Nombre:</label>
+                        <input type="text" id="nombre" name="nombre" required autocomplete="given-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="apellido">Apellido:</label>
+                        <input type="text" id="apellido" name="apellido" required autocomplete="family-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico:</label>
+                        <input type="email" id="email" name="email" required autocomplete="email">
+                    </div>
+                    <div class="form-group">
+                        <label for="celular">Teléfono Celular:</label>
+                        <input type="tel" id="celular" name="celular" required autocomplete="tel">
+                    </div>
+                    <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 El Jardín de Casa. Proyecto de Software </p>
+    </footer>
+
+</body>
+</html>

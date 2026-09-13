@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="El Jardín de Clara: catálogo de plantas de interior y exterior, con fichas descargables en PDF e información de contacto.">
+  <meta name="author" content="Clara Fernández">
+  <meta name="theme-color" content="#24382A">
+  <title>El Jardín de Clara — Plantas de interior y exterior</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilosIA.css">
+</head>
+<body>
+  <a class="saltar-enlace" href="#contenido-principal">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <div class="cabecera__marca">
+      <img src="imagenes/icono-hoja.svg" alt="" class="cabecera__icono" width="32" height="32">
+      <p class="cabecera__titulo">El Jardín de Clara</p>
+    </div>
+    <nav class="cabecera__nav" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#plantas">Plantas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="#sobre-mi">Quién mantiene el sitio</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido-principal">
+
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="hero__texto">
+        <h1 id="hero-titulo">Un jardín para mirar de cerca</h1>
+        <p>
+          Este es un pequeño registro de las plantas que cultivo en casa: algunas viven
+          adentro, en macetas junto a las ventanas, y otras afuera, entre canteros y
+          maceteros grandes. Elegí una categoría más abajo para conocerlas y descargar
+          su ficha de cuidados.
+        </p>
+        <a class="hero__boton" href="#plantas">Ver las plantas</a>
+      </div>
+      <figure class="hero__figura">
+        <img src="imagenes/rododendro.svg" alt="Ilustración de un arbusto de rododendro florecido, con flores rosadas" width="400" height="300">
+      </figure>
+    </section>
+
+    <section id="plantas" class="plantas" aria-labelledby="plantas-titulo">
+      <h2 id="plantas-titulo">Plantas del jardín</h2>
+      <p class="plantas__intro">
+        Elegí una categoría para ver las plantas asociadas y descargar el PDF con más
+        información de cada una.
+      </p>
+
+      <fieldset class="selector">
+        <legend>Elegí una categoría</legend>
+
+        <input type="radio" name="categoria" id="cat-interior" checked>
+        <label for="cat-interior">Interior</label>
+
+        <input type="radio" name="categoria" id="cat-exterior">
+        <label for="cat-exterior">Exterior</label>
+
+        <div class="lista-plantas lista-plantas--interior" role="group" aria-label="Plantas de interior">
+          <article class="planta">
+            <img src="imagenes/potos.svg" alt="Ilustración de un potos con hojas colgantes en forma de corazón" width="280" height="200" class="planta__img">
+            <h3 class="planta__nombre">Potos</h3>
+            <a class="planta__info" href="info/potos.pdf" download>+ Info (PDF)</a>
+          </article>
+
+          <article class="planta">
+            <img src="imagenes/sansevieria.svg" alt="Ilustración de una sansevieria con hojas rígidas y erguidas" width="280" height="200" class="planta__img">
+            <h3 class="planta__nombre">Sansevieria</h3>
+            <a class="planta__info" href="info/sansevieria.pdf" download>+ Info (PDF)</a>
+          </article>
+
+          <article class="planta">
+            <img src="imagenes/helecho.svg" alt="Ilustración de un helecho Boston con frondas verdes arqueadas" width="280" height="200" class="planta__img">
+            <h3 class="planta__nombre">Helecho Boston</h3>
+            <a class="planta__info" href="info/helecho.pdf" download>+ Info (PDF)</a>
+          </article>
+        </div>
+
+        <div class="lista-plantas lista-plantas--exterior" role="group" aria-label="Plantas de exterior">
+          <article class="planta">
+            <img src="imagenes/retama.svg" alt="Ilustración de ramas de retama con flores amarillas" width="280" height="200" class="planta__img">
+            <h3 class="planta__nombre">Retama</h3>
+            <a class="planta__info" href="info/retama.pdf" download>+ Info (PDF)</a>
+          </article>
+
+          <article class="planta">
+            <img src="imagenes/rododendro.svg" alt="Ilustración de un arbusto de rododendro con flores rosadas" width="280" height="200" class="planta__img">
+            <h3 class="planta__nombre">Rododendro</h3>
+            <a class="planta__info" href="info/rododendro.pdf" download>+ Info (PDF)</a>
+          </article>
+
+          <article class="planta">
+            <img src="imagenes/lavanda.svg" alt="Ilustración de plantas de lavanda con espigas violetas" width="280" height="200" class="planta__img">
+            <h3 class="planta__nombre">Lavanda</h3>
+           <a class="planta__info" href="info/lavanda.pdf" download>+ Info (PDF)</a>
+          </article>
+        </div>
+      </fieldset>
+    </section>
+
+    <section id="contacto" class="contacto" aria-labelledby="contacto-titulo">
+      <h2 id="contacto-titulo">Contacto</h2>
+      <p class="contacto__intro">¿Tenés dudas sobre alguna planta o querés visitar el jardín? Escribime.</p>
+
+      <form class="formulario" action="#" method="post">
+        <fieldset>
+          <legend>Dejá tu consulta</legend>
+
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="given-name" required>
+          </div>
+
+          <div class="campo">
+            <label for="apellido">Apellido</label>
+            <input type="text" id="apellido" name="apellido" autocomplete="family-name" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+
+          <div class="campo">
+            <label for="celular">Celular</label>
+            <input type="tel" id="celular" name="celular" autocomplete="tel" placeholder="Ej: 11 5555 5555">
+          </div>
+
+          <div class="campo campo--ancho">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="formulario__boton">Enviar consulta</button>
+        </fieldset>
+      </form>
+    </section>
+
+    <section id="sobre-mi" class="sobre-mi" aria-labelledby="sobre-mi-titulo">
+      <h2 id="sobre-mi-titulo">Quién mantiene este sitio</h2>
+      <div class="sobre-mi__contenido">
+        <img src="imagenes/jardinera.svg" alt="Ilustración de una persona regando plantas con una regadera" width="220" height="220" class="sobre-mi__img">
+        <div class="sobre-mi__texto">
+          <p>
+            Hola, soy Clara. Este jardín empezó con una sola sansevieria en la ventana
+            de la cocina y hoy ocupa buena parte del patio y varios rincones de la casa.
+          </p>
+          <p>
+            Armé este sitio para llevar un registro de las plantas que voy incorporando,
+            compartir lo que aprendo sobre sus cuidados y tener a mano un lugar donde
+            quien quiera pueda escribirme con preguntas o para coordinar una visita.
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <p>El Jardín de Clara · Sitio estático, hecho solo con HTML y CSS.</p>
+    <address>
+      Contacto: <a href="mailto:clara@eljardindeclara.com.ar">clara@eljardindeclara.com.ar</a>
+    </address>
+  </footer>
+</body>
+</html>

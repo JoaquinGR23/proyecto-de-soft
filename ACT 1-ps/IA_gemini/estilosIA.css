@@ -1,0 +1,310 @@
+/* ==========================================================================
+   1. VARIABLES DE DISEÑO (Temática Jardín y Accesibilidad de Contraste)
+   ========================================================================== */
+:root {
+    --color-principal: #1e4620;       /* Verde bosque oscuro (Excelente contraste) */
+    --color-secundario: #3a5f43;      /* Verde follaje medio */
+    --color-acento: #2d6a4f;          /* Verde interacción activa */
+    --color-fondo: #f9fbf7;           /* Blanco roto/verdoso muy claro */
+    --color-fondo-alt: #edf2ea;       /* Fondo alternativo gris verdoso suave */
+    --color-texto: #1b261b;           /* Casi negro para lectura óptima */
+    --color-borde: #ddd;              /* Sutil pedido por enunciado */
+    --fuente-principal: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+/* ==========================================================================
+   2. RESET Y ESTILOS GENERALES (Mobile-First)
+   ========================================================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 100%; /* 16px base */
+}
+
+body {
+    font-family: var(--fuente-principal);
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+}
+
+/* Estilos de Enfoque para Navegación Exclusiva por Teclado */
+a:focus, input:focus, button:focus {
+    outline: 3px solid var(--color-secundario);
+    outline-offset: 2px;
+}
+
+h1, h2, h3 {
+    color: var(--color-principal);
+    margin-bottom: 1rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+/* ==========================================================================
+   3. ARQUITECTURA DE DISEÑO (Layout y Componentes)
+   ========================================================================== */
+.section-padding {
+    padding: 3rem 1rem;
+}
+
+.bg-alternativo {
+    background-color: var(--color-fondo-alt);
+}
+
+.container-reducido {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Header y Navegación */
+header {
+    background-color: var(--color-principal);
+    color: #fff;
+    padding: 1.5rem 1rem;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+header h1 {
+    color: #fff;
+    font-size: 1.6rem;
+    margin-bottom: 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 1.5rem;
+}
+
+header nav a {
+    color: #edf2ea;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.25rem 0.5rem;
+    transition: color 0.2s ease;
+}
+
+header nav a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+/* ==========================================================================
+   4. CONTROL DEL RADIO HACK (Filtrado Estático Puro)
+   ========================================================================== */
+.filtro-control {
+    max-width: 1200px;
+    margin: 2rem auto 0 auto;
+    text-align: center;
+}
+
+/* Ocultar físicamente los inputs radio pero mantenerlos accesibles */
+.filtro-control input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Estilos de botones falsos basados en los labels asociados */
+.btn-filtro {
+    display: inline-block;
+    padding: 0.6rem 1.2rem;
+    margin: 0.25rem;
+    background-color: #fff;
+    border: 2px solid var(--color-secundario);
+    color: var(--color-secundario);
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.btn-filtro:hover {
+    background-color: var(--color-fondo-alt);
+}
+
+/* Estado Activo mediante el estado Checked de los inputs invisibles */
+#cat-interior:checked ~ label[for="cat-interior"],
+#cat-exterior:checked ~ label[for="cat-exterior"] {
+    background-color: var(--color-secundario);
+    color: #fff;
+}
+
+/* Lógica de filtrado de hermanos generales */
+#cat-interior:checked ~ .grid-plantas .exterior {
+    display: none;
+}
+
+#cat-exterior:checked ~ .grid-plantas .interior {
+    display: none;
+}
+
+/* ==========================================================================
+   5. GRID DE PLANTAS Y TARJETAS (Estructura Solicitada)
+   ========================================================================== */
+.grid-plantas {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    margin-top: 2.5rem;
+    text-align: left;
+}
+
+/* Tarjeta base con parámetros obligatorios de la consigna */
+.tarjeta-planta {
+    background-color: #fff;
+    border: 1px solid var(--color-borde);      /* Requisito Enunciado */
+    border-radius: 8px;                         /* Requisito Enunciado */
+    padding: 16px;                              /* Requisito Enunciado */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.tarjeta-planta h3 {
+    font-size: 1.3rem;
+    margin-bottom: 0.75rem;
+}
+
+.imagen-wrapper {
+    width: 100%;
+    height: 220px;
+    overflow: hidden;
+    border-radius: 4px;
+    margin-bottom: 1rem;
+}
+
+.tarjeta-planta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.tarjeta-planta:hover img {
+    transform: scale(1.03);
+}
+
+.btn-pdf {
+    display: block;
+    text-align: center;
+    background-color: var(--color-principal);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 0.6rem;
+    border-radius: 6px;
+    transition: background-color 0.2s ease;
+}
+
+.btn-pdf:hover {
+    background-color: var(--color-acento);
+}
+
+/* ==========================================================================
+   6. FORMULARIO SEMÁNTICO Y ACCESIBLE
+   ========================================================================== */
+.formulario-contacto {
+    background-color: #fff;
+    border: 1px solid var(--color-borde);
+    border-radius: 8px;
+    padding: 2rem;
+    margin-top: 1.5rem;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    margin-bottom: 1.25rem;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: var(--color-texto);
+}
+
+.form-group input {
+    font-family: inherit;
+    font-size: 1rem;
+    padding: 0.6rem;
+    border: 1px solid var(--color-borde);
+    border-radius: 4px;
+    background-color: var(--color-fondo);
+}
+
+.btn-enviar {
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: var(--color-principal);
+    color: #fff;
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.btn-enviar:hover {
+    background-color: var(--color-acento);
+}
+
+/* ==========================================================================
+   7. FOOTER
+   ========================================================================== */
+footer {
+    background-color: #1b261b;
+    color: #edf2ea;
+    text-align: center;
+    padding: 2rem 1rem;
+    font-size: 0.9rem;
+    margin-top: 4rem;
+}
+
+/* ==========================================================================
+   8. MEDIA QUERIES (Adaptabilidad Responsiva)
+   ========================================================================== */
+@media (min-width: 600px) {
+    .header-container {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+    
+    .grid-plantas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 900px) {
+    .grid-plantas {
+        grid-template-columns: repeat(3, 1fr);
+    }
+    
+    .section-padding {
+        padding: 4rem 2rem;
+    }
+}

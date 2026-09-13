@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="titleHelecho">
+  <title id="titleHelecho">Ilustración de un helecho con frondas curvas en maceta colgante</title>
+  <rect width="400" height="300" fill="#F2F4EC"/>
+  <ellipse cx="200" cy="272" rx="120" ry="10" fill="#24382A" opacity="0.08"/>
+  <path d="M155 235 L170 190 Q200 172 230 190 L245 235 Z" fill="#6B4F3B"/>
+  <rect x="155" y="227" width="90" height="12" fill="#563E2E"/>
+  <g fill="none" stroke="#4F6F52" stroke-width="4" stroke-linecap="round">
+    <path id="frond1" d="M200 195 C 170 175, 130 150, 95 100"/>
+    <path id="frond2" d="M200 195 C 180 160, 160 120, 150 75"/>
+    <path id="frond3" d="M200 195 C 200 155, 200 110, 200 65"/>
+    <path id="frond4" d="M200 195 C 220 160, 240 120, 250 75"/>
+    <path id="frond5" d="M200 195 C 230 175, 270 150, 305 100"/>
+  </g>
+  <g stroke="#A9C1A0" stroke-width="3" stroke-linecap="round">
+    <path d="M120 130 l14 -10 M135 115 l14 -9 M150 100 l13 -9 M165 86 l13 -8" />
+    <path d="M165 150 l16 -6 M172 132 l15 -5 M180 114 l14 -5 M188 96 l13 -5" />
+    <path d="M200 150 l0 -16 M200 130 l0 -16 M200 110 l0 -16 M200 90 l0 -16" />
+    <path d="M235 150 l-16 -6 M228 132 l-15 -5 M220 114 l-14 -5 M212 96 l-13 -5" />
+    <path d="M280 130 l-14 -10 M265 115 l-14 -9 M250 100 l-13 -9 M235 86 l-13 -8" />
+  </g>
+</svg>

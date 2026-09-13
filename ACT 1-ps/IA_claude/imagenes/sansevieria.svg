@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="titleSansevieria">
+  <title id="titleSansevieria">Ilustración de una sansevieria de hojas erguidas en maceta</title>
+  <rect width="400" height="300" fill="#F2F4EC"/>
+  <ellipse cx="200" cy="272" rx="120" ry="10" fill="#24382A" opacity="0.08"/>
+  <path d="M150 240 L165 175 Q200 155 235 175 L250 240 Z" fill="#B5487B" opacity="0.15" stroke="#6B4F3B" stroke-width="0"/>
+  <path d="M150 240 L165 175 Q200 155 235 175 L250 240 Z" fill="none" stroke="#6B4F3B" stroke-width="0"/>
+  <path d="M148 238 L164 172 Q200 152 236 172 L252 238 Z" fill="#6B4F3B"/>
+  <rect x="148" y="230" width="104" height="12" fill="#563E2E"/>
+  <g fill="#4F6F52" stroke="#24382A" stroke-width="2">
+    <path d="M175 230 C 165 170, 168 110, 178 65 C 184 60 190 60 195 66 C 190 112 186 172 190 230 Z"/>
+    <path d="M198 230 C 194 165, 196 95, 200 55 C 205 50 212 50 216 56 C 213 98 210 168 214 230 Z"/>
+    <path d="M223 230 C 219 168, 222 108, 232 68 C 238 63 244 64 247 70 C 240 112 233 172 232 230 Z"/>
+    <path d="M205 230 C 205 175, 202 120, 195 90 C 200 84 207 85 210 92 C 216 122 214 176 216 230 Z"/>
+  </g>
+  <g fill="#D6A226" opacity="0.55">
+    <path d="M175 230 C 165 170, 168 110, 178 65" fill="none" stroke="#D6A226" stroke-width="1.5"/>
+    <path d="M223 230 C 219 168, 222 108, 232 68" fill="none" stroke="#D6A226" stroke-width="1.5"/>
+  </g>
+</svg>

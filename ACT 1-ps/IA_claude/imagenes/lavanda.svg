@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="titleLavanda">
+  <title id="titleLavanda">Ilustración de plantas de lavanda con espigas violetas</title>
+  <rect width="400" height="300" fill="#F2F4EC"/>
+  <ellipse cx="200" cy="272" rx="130" ry="10" fill="#24382A" opacity="0.08"/>
+  <g fill="none" stroke="#6B8F71" stroke-width="4" stroke-linecap="round">
+    <path d="M120 250 C 115 210, 118 175, 122 140"/>
+    <path d="M160 250 C 158 205, 162 165, 165 120"/>
+    <path d="M200 250 C 200 200, 200 155, 200 105"/>
+    <path d="M240 250 C 242 205, 238 165, 235 120"/>
+    <path d="M280 250 C 285 210, 282 175, 278 140"/>
+  </g>
+  <g fill="#7C5AA6">
+    <g transform="translate(122,130)"><ellipse rx="7" ry="12"/><ellipse rx="7" ry="12" cy="16"/><ellipse rx="7" ry="12" cy="32"/></g>
+    <g transform="translate(165,108)"><ellipse rx="8" ry="13"/><ellipse rx="8" ry="13" cy="17"/><ellipse rx="8" ry="13" cy="34"/></g>
+    <g transform="translate(200,95)"><ellipse rx="8" ry="14"/><ellipse rx="8" ry="14" cy="18"/><ellipse rx="8" ry="14" cy="36"/></g>
+    <g transform="translate(235,108)"><ellipse rx="8" ry="13"/><ellipse rx="8" ry="13" cy="17"/><ellipse rx="8" ry="13" cy="34"/></g>
+    <g transform="translate(278,130)"><ellipse rx="7" ry="12"/><ellipse rx="7" ry="12" cy="16"/><ellipse rx="7" ry="12" cy="32"/></g>
+  </g>
+</svg>
